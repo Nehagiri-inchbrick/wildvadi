@@ -582,9 +582,25 @@ a {
 
 .section-night {
   position: relative;
-  background: radial-gradient(circle at 50% 25%, #1d2b64 0%, #141d46 65%, #10173a 100%);
+  background:
+    radial-gradient(circle at 50% 12%, rgba(63, 94, 177, 0.48) 0%, transparent 28%),
+    radial-gradient(circle at 12% 72%, rgba(255, 183, 43, 0.08) 0%, transparent 20%),
+    radial-gradient(circle at 50% 25%, #1d2b64 0%, #141d46 65%, #10173a 100%);
   padding: 64px 0 135px;
   overflow: hidden;
+}
+
+.section-night::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.7) 0 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(255, 213, 79, 0.5) 0 1px, transparent 1.5px);
+  background-size: 96px 96px, 143px 143px;
+  background-position: 12px 18px, 48px 64px;
+  opacity: 0.18;
+  pointer-events: none;
 }
 
 .night-stars .star {
@@ -622,11 +638,25 @@ a {
 
 .section-kicker {
   text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
   margin: 0;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 2.4px;
-  color: rgba(255, 255, 255, 0.78);
+  color: #ffd54f;
+}
+
+.section-kicker span {
+  width: 34px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #ffd54f);
+}
+
+.section-kicker span:last-child {
+  transform: rotate(180deg);
 }
 
 .section-heading {
@@ -639,31 +669,41 @@ a {
   color: #fff;
 }
 
+.section-heading em {
+  color: #ffd54f;
+  font-style: normal;
+  text-shadow: 0 8px 28px rgba(255, 183, 43, 0.22);
+}
+
 /* 4-Card Carousel Matching Reference */
 .attractions-carousel {
   display: flex;
   align-items: center;
   gap: 14px;
   position: relative;
+  z-index: 2;
 }
 
 .carousel-arrow {
   flex-shrink: 0;
-  width: 46px;
-  height: 46px;
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
-  border: 0;
-  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 213, 79, 0.45);
+  background: rgba(13, 20, 57, 0.72);
   color: var(--amber-bright);
   cursor: pointer;
   display: grid;
   place-items: center;
-  transition: background 0.25s ease, transform 0.25s ease;
+  box-shadow: 0 12px 24px rgba(4, 8, 30, 0.28);
+  transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .carousel-arrow:hover {
-  background: rgba(255, 213, 79, 0.2);
-  transform: scale(1.1);
+  background: #ffd54f;
+  color: #151d48;
+  transform: scale(1.08);
+  box-shadow: 0 12px 32px rgba(255, 213, 79, 0.28);
 }
 
 .attraction-grid {
@@ -678,12 +718,16 @@ a {
   text-align: center;
   padding: 18px 14px 20px;
   border-radius: 34px;
+  border: 1px solid transparent;
+  position: relative;
   transition: transform 0.35s ease, background 0.35s ease, box-shadow 0.35s ease;
   cursor: pointer;
 }
 
 .attraction-card:hover {
   transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.055);
+  border-color: rgba(255, 213, 79, 0.22);
 }
 
 .attraction-card .card-thumb {
