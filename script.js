@@ -29,7 +29,7 @@
   const fsAuto = document.getElementById('fsAuto');
   const heroBanner = document.getElementById('heroBanner');
 
-  if (fsTrack) {
+  if (fsTrack && fsTrack.querySelectorAll('.fs-slide').length > 1) {
     const slides = Array.from(fsTrack.querySelectorAll('.fs-slide'));
     let current = 0;
     let timer = null;
@@ -129,139 +129,11 @@
     queue();
   }
 
-  // 3. Popular Attractions 4-Card Carousel (Exact WildVadi Copy)
-  const attractions = [
-    {
-      title: 'DO OR DYE',
-      desc: 'Dodge, aim, and splatter your way to victory in a colorful battle!',
-      img: 'https://www.wildvadi.com/assets/images/opt/paingtball.webp',
-      url: 'https://www.wildvadi.com/zone/do-or-dye'
-    },
-    {
-      title: 'SKY CYCLING',
-      desc: 'Pedal through the clouds on an adventure like no other!',
-      img: 'https://www.wildvadi.com/assets/images/opt/sky-cycle.webp',
-      url: 'https://www.wildvadi.com/zone/catch-the-sky'
-    },
-    {
-      title: 'SKY ROLLER',
-      desc: 'Walk, roll, and balance your way through the sky!',
-      img: 'https://www.wildvadi.com/assets/images/opt/sky-rolling.webp',
-      url: 'https://www.wildvadi.com/zone/catch-the-sky'
-    },
-    {
-      title: 'ZIPLINING',
-      desc: 'Zoom across the sky in an adrenaline-packed ride!',
-      img: 'https://www.wildvadi.com/assets/images/opt/Ziplining.webp',
-      url: 'https://www.wildvadi.com/zone/catch-the-sky'
-    },
-    {
-      title: 'FLYING FOX',
-      desc: 'Glide through the air and feel the rush of the wild!',
-      img: 'https://www.wildvadi.com/assets/images/opt/flyingfox.jpeg',
-      url: 'https://www.wildvadi.com/zone/catch-the-sky'
-    },
-    {
-      title: 'JUNGLE SAFARI',
-      desc: 'Wander through nature and meet exotic birds by the fish & duck pond!',
-      img: 'https://www.wildvadi.com/assets/images/opt/final-mini-safari-2.webp',
-      url: 'https://www.wildvadi.com/zone/jungle-safari'
-    },
-    {
-      title: 'TRAILBLAZER',
-      desc: 'Rev up and conquer rugged terrains on an ATV thrill ride!',
-      img: 'https://www.wildvadi.com/assets/images/opt/tripp.webp',
-      url: 'https://www.wildvadi.com/zone/trailblazer'
-    },
-    {
-      title: 'WICKET BOX',
-      desc: 'Step onto the pitch, grab your bat, and hit those sixers!',
-      img: 'https://www.wildvadi.com/assets/images/cricket.jpg',
-      url: 'https://www.wildvadi.com/zone/wicket-box'
-    },
-    {
-      title: 'SPLASH ZONE',
-      desc: 'Poolside fun & rain dance beats make this the ultimate water party!',
-      img: 'https://www.wildvadi.com/assets/images/final-splash-zone.jpg',
-      url: 'https://www.wildvadi.com/zones'
-    }
-  ];
-
-  const attractionGrid = document.getElementById('attractionGrid');
-  const attrPrev = document.getElementById('attrPrev');
-  const attrNext = document.getElementById('attrNext');
-  const attrDots = document.getElementById('attrDots');
-
-  let startIndex = 0;
-  let featuredSlot = 1;
-
-  function renderAttractions() {
-    if (!attractionGrid) return;
-    attractionGrid.innerHTML = '';
-
-    for (let slot = 0; slot < 4; slot++) {
-      const idx = (startIndex + slot) % attractions.length;
-      const item = attractions[idx];
-
-      const card = document.createElement('article');
-      card.className = 'attraction-card' + (slot === featuredSlot ? ' is-featured' : '');
-      card.innerHTML = `
-        <div class="card-thumb">
-          <img src="${item.img}" alt="${item.title}" loading="lazy" />
-        </div>
-        <h3>${item.title}</h3>
-        <p>${item.desc}</p>
-      `;
-
-      card.addEventListener('click', () => {
-        if (slot === featuredSlot) {
-          window.open(item.url, '_blank', 'noopener,noreferrer');
-        } else {
-          featuredSlot = slot;
-          renderAttractions();
-        }
-      });
-
-      attractionGrid.appendChild(card);
-    }
-
-    if (attrDots) {
-      attrDots.innerHTML = '';
-      attractions.forEach((_, idx) => {
-        const dot = document.createElement('button');
-        dot.type = 'button';
-        dot.setAttribute('aria-label', `Go to attraction ${idx + 1}`);
-        if (idx === (startIndex + featuredSlot) % attractions.length) {
-          dot.classList.add('active');
-        }
-        dot.addEventListener('click', () => {
-          startIndex = (idx - featuredSlot + attractions.length) % attractions.length;
-          renderAttractions();
-        });
-        attrDots.appendChild(dot);
-      });
-    }
-  }
-
-  if (attrPrev && attrNext) {
-    attrPrev.addEventListener('click', () => {
-      startIndex = (startIndex - 1 + attractions.length) % attractions.length;
-      renderAttractions();
-    });
-
-    attrNext.addEventListener('click', () => {
-      startIndex = (startIndex + 1) % attractions.length;
-      renderAttractions();
-    });
-  }
-
-  renderAttractions();
-
   // 3. Polaroid Photo Gallery Slider
   const galleryItems = [
     {
-      src: 'https://www.wildvadi.com/assets/images/gallery/1.jpeg',
-      caption: 'Sky-High Thrills & Park Views'
+      src: 'https://www.wildvadi.com/assets/images/gallery/2.jpeg',
+      caption: 'Family Moments at WildVadi'
     },
     {
       src: 'https://www.wildvadi.com/assets/images/gallery/2.jpeg',
@@ -464,26 +336,11 @@
 
   // 6. Big 3D Activity Gallery Slider + All Images Grid + Photo Lightbox
   const bigGalleryPhotos = [
-    { src: 'https://www.wildvadi.com/assets/images/gallery/1.jpeg', tag: 'Activity Gallery', title: 'Sky-High Thrills at WildVadi' },
     { src: 'https://www.wildvadi.com/assets/images/gallery/2.jpeg', tag: 'Family Fun', title: 'Joyful Moments Together' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/3.jpeg', tag: 'Action Zone', title: 'Outdoor Challenges & Team Spirit' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/4.jpeg', tag: 'School Outing', title: 'Outdoor Learning & Play' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/5.jpeg', tag: 'Corporate Day', title: 'Bonding Beyond the Office' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/6.jpeg', tag: 'Splash Zone', title: 'Poolside & Rain Dance Party' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/7.jpeg', tag: 'Catch the Sky', title: 'Aerial Adventure Courses' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/8.jpeg', tag: 'Park Highlights', title: 'Non-Stop Excitement Across Zones' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/9.jpeg', tag: 'Tiny Tots', title: 'Kids Play & Adventure Kingdom' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/10.jpeg', tag: 'Group Celebrations', title: 'Memories That Last a Lifetime' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/11.jpeg', tag: 'Challenge Zone', title: 'Test Your Strength & Balance' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/12.jpeg', tag: 'Nature Trail', title: 'Where Adventure Meets Nature' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/13.jpeg', tag: 'Fun Under the Sun', title: 'Classic Outdoor Park Games' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/14.jpeg', tag: 'Weekend Vibes', title: 'Sun-Soaked Thrills in Gurugram' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/15.jpeg', tag: 'WildVadi Park', title: 'NCR’s Ultimate Theme Park' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/Ziplining.webp', tag: 'Ziplining', title: 'Zoom Across the Sky' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/paingtball.webp', tag: 'Do or Dye', title: 'Colorful Paintball Battle' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/sky-cycle.webp', tag: 'Sky Cycling', title: 'Pedal Through the Clouds' },
+    { src: 'https://www.wildvadi.com/assets/images/opt/Ziplining.webp', tag: 'Sky Adventures', title: 'Zoom Across the Sky' },
+    { src: 'https://www.wildvadi.com/assets/images/final-splash-zone.jpg', tag: 'Splash Zone', title: 'Poolside & Rain Dance Party' },
     { src: 'https://www.wildvadi.com/assets/images/opt/tripp.webp', tag: 'Trailblazer', title: 'Rugged ATV Thrill Ride' },
-    { src: 'https://www.wildvadi.com/assets/images/final-splash-zone.jpg', tag: 'Splash Zone', title: 'Ultimate DJ Rain Dance & Pool' }
+    { src: 'https://www.wildvadi.com/assets/images/opt/paingtball.webp', tag: 'Action & Play', title: 'Colorful Paintball Battle' }
   ];
 
   const stageMainImg = document.getElementById('stageMainImg');
@@ -509,7 +366,7 @@
   const photoModalNext = document.getElementById('photoModalNext');
 
   let bigIndex = 0;
-  let autoPlayEnabled = true;
+  let autoPlayEnabled = false;
   let autoTimer = null;
 
   function formatSlideNumber(num) {

@@ -1188,7 +1188,8 @@
 }
 
 .inner-footer .footer-col a[aria-current="page"] {
-  color: #ffd54f;
+  color: #9a710d;
+  font-weight: 900;
 }
 
 .inner-footer .footer-grid {

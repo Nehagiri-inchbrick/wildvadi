@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WildVadi Adventure Park Gurgaon – Thrill Meets Nature</title>
+  <title>WildVadi | Outdoor Adventures &amp; Family Fun in Gurugram</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Bricolage+Grotesque:wght@700;800&family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Kaushan+Script&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="home.css" />
 </head>
-<body>
+
+<body class="home-page">
   <!-- ================= FLOATING HEADER ================= -->
   <header class="site-header" id="top">
     <nav class="nav-container" aria-label="Primary navigation">
       <a href="#top" class="brand-logo" aria-label="WildVadi Home">
         <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+        <span class="brand-wordmark" aria-hidden="true">WildVadi</span>
       </a>
 
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -22,18 +28,27 @@
       </button>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="zones.html">Zones</a></li>
-        <li><a href="wildvadi.html">Wildvadi</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="group-booking.html">Group Booking</a></li>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="blogs.html">Blogs</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="wildvadi.html">Park <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li><a href="#attractions">Attractions <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li><a href="zones.html">Experiences <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Group Outings <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="family-events.html" target="_blank" rel="noopener noreferrer">Family Events</a></li>
+            <li><a href="corporate-events.html" target="_blank" rel="noopener noreferrer">Corporate Events</a></li>
+            <li><a href="school-college-events.html" target="_blank" rel="noopener noreferrer">School &amp; College Events</a></li>
+          </ul>
+        </li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
 
       <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer" class="btn-book-nav">
-        <span>Book Now</span>
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <span>Book Tickets</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M5 12h14M13 5l7 7-7 7" />
         </svg>
       </a>
@@ -41,608 +56,958 @@
   </header>
 
   <main>
-    <!-- ================= FULLSCREEN HERO SLIDER ================= -->
-    <section class="hero-banner" id="heroBanner" aria-roledescription="carousel" aria-label="Wildvadi image banner">
-      <div class="fs-track" id="fsTrack">
-        <article class="fs-slide is-active">
-          <img src="https://www.wildvadi.com/assets/images/gallery/1.jpeg" alt="WildVadi adventure park experience" />
-        </article>
-        <article class="fs-slide">
-          <img src="https://www.wildvadi.com/assets/images/opt/Ziplining.webp" alt="Ziplining over the park" />
-        </article>
-        <article class="fs-slide">
-          <img src="https://www.wildvadi.com/assets/images/opt/sky-cycle.webp" alt="Sky cycling at WildVadi" />
-        </article>
-        <article class="fs-slide">
-          <img src="https://www.wildvadi.com/assets/images/final-splash-zone.jpg" alt="Splash Zone water play" />
-        </article>
-        <article class="fs-slide">
-          <img src="https://www.wildvadi.com/assets/images/opt/tripp.webp" alt="Trailblazer ATV ride" />
-        </article>
-        <article class="fs-slide">
-          <img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp" alt="Do or Dye color battle" />
-        </article>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-adventure" id="heroBanner" aria-label="WildVadi zipline adventure">
+      <div class="hero-bg-wrap">
+        <img src="assets/hero-zipline.jpg" alt="Guest enjoying the Flying Fox zipline at WildVadi" class="hero-bg-img"
+          id="heroParallaxImg" />
+        <div class="hero-sky-scrim" aria-hidden="true"></div>
       </div>
 
-      <button type="button" class="fs-arrow prev" id="fsPrev" aria-label="Previous banner image">
-        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M15 18l-6-6 6-6" />
-        </svg>
-      </button>
-      <button type="button" class="fs-arrow next" id="fsNext" aria-label="Next banner image">
-        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M9 18l6-6-6-6" />
-        </svg>
-      </button>
+      <!-- Ambient floating sun motes & leaves -->
+      <div class="hero-particles" aria-hidden="true" id="heroParticles"></div>
 
-      <div class="fs-controls">
-        <div class="fs-dots" id="fsDots" role="tablist" aria-label="Banner slides"></div>
-        <button type="button" class="fs-auto" id="fsAuto" aria-label="Pause slideshow" aria-pressed="true">
-          <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M7 5h4v14H7zM15 5h4v14h-4z" />
-          </svg>
-          <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M8 5v14l11-7z" />
-          </svg>
-        </button>
+      <!-- Desktop-only atmospheric sun halo & drifting cloud wisps -->
+      <div class="hero-sun-halo desktop-only-hero" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge-pill desktop-only-hero">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>GURUGRAM'S #1 OUTDOOR ADVENTURE PARK &bull; 4.6★</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-line-top">Make Every Day a</span>
+            <span class="hero-line-main">
+              <span class="word-wild">Wild</span>
+              <span class="word-adventure-wrap">
+                <span class="word-adventure">Adventure</span>
+                <svg class="adventure-underline" viewBox="0 0 260 22" fill="none" aria-hidden="true">
+                  <path d="M6 15C68 5 182 4 254 13" stroke="#f7b731" stroke-width="5.5" stroke-linecap="round" />
+                </svg>
+                <span class="sparkle sp-1" aria-hidden="true"></span>
+                <span class="sparkle sp-2" aria-hidden="true"></span>
+                <span class="sparkle sp-3" aria-hidden="true"></span>
+              </span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Outdoor adventures, family fun<br />and unforgettable experiences
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer"
+              class="btn-sun-pill magnetic-btn">
+              <span>Book Tickets</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#plan-day" class="btn-cream-pill">Plan Your Visit</a>
+          </div>
+        </div>
+
+        <!-- Desktop-only floating park pass card -->
+        <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer"
+          class="hero-floating-pass desktop-only-hero" aria-label="Grab 50% Pre-Book Offer">
+          <span class="pass-tag">LIMITED OFFER</span>
+          <strong>50% Off Pre-Book</strong>
+          <small>Open Daily • 9 AM – 6 PM &rarr;</small>
+        </a>
+      </div>
+
+      <!-- Desktop-only scroll down cue -->
+      <a href="#attractions" class="hero-scroll-cue desktop-only-hero" aria-label="Scroll to explore adventures">
+        <span>Scroll to Explore</span>
+        <span class="scroll-cue-pill" aria-hidden="true">↓</span>
+      </a>
+
+      <!-- Swaying corner foliage -->
+      <div class="leaf-accent leaf-left" aria-hidden="true">
+        <svg viewBox="0 0 140 120" fill="none">
+          <path d="M-10,95 C30,85 65,60 95,20" stroke="#2f6f23" stroke-width="4" stroke-linecap="round" />
+          <ellipse cx="35" cy="70" rx="26" ry="12" transform="rotate(-25 35 70)" fill="#58a62a" />
+          <ellipse cx="62" cy="48" rx="24" ry="11" transform="rotate(-40 62 48)" fill="#6ec038" />
+          <ellipse cx="22" cy="42" rx="20" ry="10" transform="rotate(15 22 42)" fill="#458e22" />
+          <ellipse cx="88" cy="24" rx="18" ry="9" transform="rotate(-55 88 24)" fill="#7ed145" />
+        </svg>
+      </div>
+
+      <!-- Organic Cream Bottom Wave -->
+      <div class="hero-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,45 C280,105 560,10 920,58 C1170,92 1330,45 1440,24 L1440,110 L0,110 Z" fill="#fbf7ec" />
+        </svg>
       </div>
     </section>
 
-    <!-- ================= SECTION 1: POPULAR ATTRACTIONS (NIGHT SKY) ================= -->
-    <section class="section-night" id="attractions">
-      <div class="night-stars" aria-hidden="true">
-        <span class="star" style="top:10%;left:8%;--d:2.4s"></span>
-        <span class="star" style="top:18%;left:24%;--d:3.2s"></span>
-        <span class="star" style="top:12%;left:42%;--d:1.9s"></span>
-        <span class="star" style="top:8%;left:67%;--d:2.8s"></span>
-        <span class="star" style="top:22%;left:84%;--d:3.5s"></span>
-        <span class="star" style="top:35%;left:14%;--d:2.2s"></span>
-        <span class="star" style="top:40%;left:92%;--d:2.7s"></span>
-        <span class="star" style="top:58%;left:6%;--d:3.1s"></span>
-        <span class="star" style="top:64%;left:78%;--d:2.0s"></span>
-        <span class="star" style="top:28%;left:55%;--d:3.6s"></span>
-        <span class="star" style="top:72%;left:28%;--d:2.5s"></span>
-        <span class="star" style="top:16%;left:93%;--d:1.8s"></span>
+    <!-- ================= SECTION 1: FIND YOUR KIND OF ADVENTURE ================= -->
+    <section class="section-cream section-adventures" id="attractions">
+      <div class="container">
+        <div class="adv-header-row" data-reveal="up">
+          <div class="lined-heading adv-lined">
+            <span class="heading-line" aria-hidden="true"></span>
+            <h2>Find Your Kind of Adventure</h2>
+            <span class="heading-line" aria-hidden="true"></span>
+          </div>
+          <p class="adv-sub">Choose your pace — from sky-high ziplines to refreshing water splashes</p>
+        </div>
+
+        <div class="adv-slider-controls" data-reveal="up">
+          <div class="adv-zone-pills" id="advZonePills" role="tablist" aria-label="Adventure zones">
+            <button type="button" class="adv-pill is-active" data-slide="0">Sky Adventures</button>
+            <button type="button" class="adv-pill" data-slide="1">Action &amp; Play</button>
+            <button type="button" class="adv-pill" data-slide="2">Nature &amp; Discovery</button>
+            <button type="button" class="adv-pill" data-slide="3">Splash &amp; Chill</button>
+            <button type="button" class="adv-pill" data-slide="4">ATV Trailblazer</button>
+            <button type="button" class="adv-pill" data-slide="5">Paintball Arena</button>
+          </div>
+
+          <div class="adv-nav-arrows">
+            <span class="adv-counter" id="advCounter">01 / 06</span>
+            <button type="button" class="adv-arrow-btn" id="advPrev" aria-label="Previous adventure">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6" /></svg>
+            </button>
+            <button type="button" class="adv-arrow-btn" id="advNext" aria-label="Next adventure">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6" /></svg>
+            </button>
+          </div>
+        </div>
       </div>
 
-      <svg class="trail-svg night-trail" viewBox="0 0 1200 560" fill="none" aria-hidden="true">
-        <path d="M 80 -10 C 260 65, 980 20, 1080 220 C 1150 360, 880 490, 520 555" stroke="rgba(255,255,255,0.38)" stroke-width="2" stroke-dasharray="5 7" />
-      </svg>
+      <div class="adv-slider-viewport" id="advViewport">
+        <div class="adv-slider-track" id="advTrack">
+          <a class="adv-slide-card is-active" href="https://www.wildvadi.com/zone/catch-the-sky" target="_blank" rel="noopener noreferrer" data-slide-idx="0">
+            <div class="adv-slide-media">
+              <img src="https://www.wildvadi.com/assets/images/opt/Ziplining.webp" alt="Sky Adventures at WildVadi" />
+              <div class="adv-slide-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="adv-slide-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4M12 3v9M7 21l5-9 5 9" /></svg>
+            </div>
+            <div class="adv-slide-body">
+              <span class="adv-slide-tag">HIGH THRILLS</span>
+              <h3>Sky Adventures</h3>
+              <p>Flying Fox ziplines, sky roller &amp; high-ropes courses above the trees.</p>
+              <span class="adv-slide-cta">Explore Zone &rarr;</span>
+            </div>
+          </a>
 
-      <div class="container night-content">
-        <div class="section-icon" aria-hidden="true">
-          <svg viewBox="0 0 48 48" width="38" height="38" fill="none">
-            <path d="M24 6C24 6 33 15 33 23C33 28 29 32 24 32C19 32 15 28 15 23C15 19 17 15 19 13C19 13 20 18 23 18C23 13 24 6 24 6Z" fill="#ffb300" stroke="#fff" stroke-width="2" stroke-linejoin="round" />
-            <path d="M12 38L36 33M12 33L36 38" stroke="#fff" stroke-width="3" stroke-linecap="round" />
-          </svg>
+          <a class="adv-slide-card" href="https://www.wildvadi.com/zone/do-or-dye" target="_blank" rel="noopener noreferrer" data-slide-idx="1">
+            <div class="adv-slide-media">
+              <img src="assets/adv-action-play.jpg" alt="Action and Play at WildVadi" />
+              <div class="adv-slide-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="adv-slide-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="10" rx="5" /><path d="M8 11v4M6 13h4M16 12h.01M18 14h.01" /></svg>
+            </div>
+            <div class="adv-slide-body">
+              <span class="adv-slide-tag">KIDS &amp; ENERGY</span>
+              <h3>Action &amp; Play</h3>
+              <p>Colorful slides, climbing nets, sand pits &amp; non-stop outdoor games.</p>
+              <span class="adv-slide-cta">Explore Zone &rarr;</span>
+            </div>
+          </a>
+
+          <a class="adv-slide-card" href="https://www.wildvadi.com/zone/jungle-safari" target="_blank" rel="noopener noreferrer" data-slide-idx="2">
+            <div class="adv-slide-media">
+              <img src="https://www.wildvadi.com/assets/images/opt/final-mini-safari-2.webp" alt="Nature and Discovery at WildVadi" />
+              <div class="adv-slide-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="adv-slide-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="14" r="4" /><circle cx="17" cy="14" r="4" /><path d="M11 14h2M5 10l2-4h3M19 10l-2-4h-3" /></svg>
+            </div>
+            <div class="adv-slide-body">
+              <span class="adv-slide-tag">WILD TRAILS</span>
+              <h3>Nature &amp; Discovery</h3>
+              <p>Open-air jungle safari rides, puppet shows &amp; scenic green trails.</p>
+              <span class="adv-slide-cta">Explore Zone &rarr;</span>
+            </div>
+          </a>
+
+          <a class="adv-slide-card" href="https://www.wildvadi.com/zones" target="_blank" rel="noopener noreferrer" data-slide-idx="3">
+            <div class="adv-slide-media">
+              <img src="https://www.wildvadi.com/assets/images/final-splash-zone.jpg" alt="Splash and Chill at WildVadi" />
+              <div class="adv-slide-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="adv-slide-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 7 6 11a6 6 0 1 1-12 0c0-4 6-11 6-11z" /></svg>
+            </div>
+            <div class="adv-slide-body">
+              <span class="adv-slide-tag">COOL DOWN</span>
+              <h3>Splash &amp; Chill</h3>
+              <p>Refreshing swimming pools, rain dance floor &amp; poolside vibes.</p>
+              <span class="adv-slide-cta">Explore Zone &rarr;</span>
+            </div>
+          </a>
+
+          <a class="adv-slide-card" href="https://www.wildvadi.com/zones" target="_blank" rel="noopener noreferrer" data-slide-idx="4">
+            <div class="adv-slide-media">
+              <img src="https://www.wildvadi.com/assets/images/opt/tripp.webp" alt="ATV Trailblazer at WildVadi" />
+              <div class="adv-slide-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="adv-slide-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 17l2-7h8l2 7" /><circle cx="7.5" cy="17.5" r="2.5" /><circle cx="16.5" cy="17.5" r="2.5" /></svg>
+            </div>
+            <div class="adv-slide-body">
+              <span class="adv-slide-tag">OFF-ROAD</span>
+              <h3>ATV Trailblazer</h3>
+              <p>Rugged dirt-track ATV rides built for pure adrenaline.</p>
+              <span class="adv-slide-cta">Explore Zone &rarr;</span>
+            </div>
+          </a>
+
+          <a class="adv-slide-card" href="https://www.wildvadi.com/zone/do-or-dye" target="_blank" rel="noopener noreferrer" data-slide-idx="5">
+            <div class="adv-slide-media">
+              <img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp" alt="Paintball Arena at WildVadi" />
+              <div class="adv-slide-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="adv-slide-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="3" /></svg>
+            </div>
+            <div class="adv-slide-body">
+              <span class="adv-slide-tag">SQUAD BATTLE</span>
+              <h3>Paintball Arena</h3>
+              <p>Team-based colour ball battles &amp; archery challenges.</p>
+              <span class="adv-slide-cta">Explore Zone &rarr;</span>
+            </div>
+          </a>
         </div>
+      </div>
+    </section>
 
-        <div class="crescent-moon" aria-hidden="true">
-          <svg viewBox="0 0 60 60" width="44" height="44">
-            <path d="M40 12 A20 20 0 1 0 48 44 A15 15 0 1 1 40 12 Z" fill="#ffd54f" />
-          </svg>
+    <!-- ================= HIGHLIGHTED PARK AT A GLANCE BANNER ================= -->
+    <section class="section-highlight-glance" aria-label="WildVadi Park Highlights">
+      <div class="container">
+        <div class="glance-card" data-reveal="up">
+          <div class="glance-glow" aria-hidden="true"></div>
+
+          <div class="glance-intro">
+            <span class="glance-pill"><span class="live-dot" aria-hidden="true"></span> GURUGRAM'S WILD SIDE</span>
+            <h2>One Destination.<br /><em>Endless Thrills.</em></h2>
+          </div>
+
+          <div class="glance-stats" id="glanceStats">
+            <div class="glance-stat">
+              <div class="stat-ring" aria-hidden="true">⚡</div>
+              <strong class="stat-num" data-count="50" data-suffix="+">50+</strong>
+              <span>Outdoor Activities</span>
+            </div>
+
+            <div class="glance-stat">
+              <div class="stat-ring" aria-hidden="true">🌲</div>
+              <strong class="stat-num" data-count="15" data-suffix=" Acres">15 Acres</strong>
+              <span>Lush Green Arena</span>
+            </div>
+
+            <div class="glance-stat">
+              <div class="stat-ring" aria-hidden="true">★</div>
+              <strong class="stat-num" data-count="4.6" data-decimals="1" data-suffix="★">4.6★</strong>
+              <span>5,000+ Guest Reviews</span>
+            </div>
+
+            <div class="glance-stat">
+              <div class="stat-ring" aria-hidden="true">☀</div>
+              <strong class="stat-num">9–6 PM</strong>
+              <span>Open Every Day</span>
+            </div>
+          </div>
+
+          <div class="glance-cta">
+            <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer" class="btn-sun-pill magnetic-btn">
+              <span>50% Pre-Book Offer</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <p class="section-kicker"><span></span> ADVENTURE ZONES AT WILDVADI <span></span></p>
-        <h2 class="section-heading">POPULAR <em>ATTRACTIONS</em></h2>
+    <!-- ================= CULINARY SAFARI HIGHLIGHTED FOOD SECTION ================= -->
+    <section class="section-cream section-culinary" id="culinary-safari" aria-label="WildVadi Culinary Safari Food">
+      <div class="container">
+        <div class="culinary-highlight-box" data-reveal="up">
+          <div class="culinary-glow" aria-hidden="true"></div>
 
-        <div class="attractions-carousel">
-          <button class="carousel-arrow prev" id="attrPrev" aria-label="Previous attractions">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M15 18l-6-6 6-6" />
-            </svg>
-          </button>
+          <div class="culinary-top-bar">
+            <div class="culinary-heading-col">
+              <span class="culinary-kicker">CULINARY SAFARI</span>
+              <h2>Refuel &amp; Savor <em>WildVadi's Feast</em></h2>
+            </div>
 
-          <div class="attraction-grid" id="attractionGrid">
-            <article class="attraction-card">
-              <div class="card-thumb">
-                <img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp" alt="Do or Dye" />
+            <div class="meal-tabs" id="mealTabs" role="tablist" aria-label="Culinary Safari meal times">
+              <button type="button" class="meal-tab is-active" data-meal="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="meal-tab" data-meal="breakfast" role="tab" aria-selected="false">Breakfast</button>
+              <button type="button" class="meal-tab" data-meal="lunch" role="tab" aria-selected="false">Lunch</button>
+              <button type="button" class="meal-tab" data-meal="chaat" role="tab" aria-selected="false">Chaat &amp; Sweets</button>
+            </div>
+          </div>
+
+          <div class="food-cards-grid" id="foodCardsGrid">
+            <article class="food-card tilt-card" data-meal="breakfast">
+              <img src="assets/food-chole.jpg" alt="Hot Chole Bhature served fresh at WildVadi" loading="lazy" />
+              <div class="food-scrim" aria-hidden="true"></div>
+              <div class="card-shine" aria-hidden="true"></div>
+              <span class="food-badge">BREAKFAST</span>
+              <div class="food-overlay-title">
+                <h3>Chole Bhature</h3>
               </div>
-              <h3>DO OR DYE</h3>
-              <p>Dodge, aim, and splatter your way to victory in a colorful battle!</p>
             </article>
 
-            <article class="attraction-card is-featured">
-              <div class="card-thumb">
-                <img src="https://www.wildvadi.com/assets/images/opt/sky-cycle.webp" alt="Sky Cycling" />
+            <article class="food-card tilt-card" data-meal="lunch">
+              <img src="assets/food-paneer.jpg" alt="Rich Paneer Butter Masala at Culinary Safari" loading="lazy" />
+              <div class="food-scrim" aria-hidden="true"></div>
+              <div class="card-shine" aria-hidden="true"></div>
+              <span class="food-badge">ROYAL LUNCH</span>
+              <div class="food-overlay-title">
+                <h3>Paneer Butter Masala</h3>
               </div>
-              <h3>SKY CYCLING</h3>
-              <p>Pedal through the clouds on an adventure like no other!</p>
             </article>
 
-            <article class="attraction-card">
-              <div class="card-thumb">
-                <img src="https://www.wildvadi.com/assets/images/opt/sky-rolling.webp" alt="Sky Roller" />
+            <article class="food-card tilt-card" data-meal="chaat">
+              <img src="assets/food-golgappa.jpg" alt="Crispy Golgappa and street chaat" loading="lazy" />
+              <div class="food-scrim" aria-hidden="true"></div>
+              <div class="card-shine" aria-hidden="true"></div>
+              <span class="food-badge">STREET CHAAT</span>
+              <div class="food-overlay-title">
+                <h3>Crispy Golgappa</h3>
               </div>
-              <h3>SKY ROLLER</h3>
-              <p>Walk, roll, and balance your way through the sky!</p>
             </article>
 
-            <article class="attraction-card">
-              <div class="card-thumb">
-                <img src="https://www.wildvadi.com/assets/images/opt/Ziplining.webp" alt="Ziplining" />
+            <article class="food-card tilt-card" data-meal="chaat">
+              <img src="assets/food-jalebi.jpg" alt="Warm crispy Jalebi dessert" loading="lazy" />
+              <div class="food-scrim" aria-hidden="true"></div>
+              <div class="card-shine" aria-hidden="true"></div>
+              <span class="food-badge">SWEETS &amp; CHAI</span>
+              <div class="food-overlay-title">
+                <h3>Hot Jalebi</h3>
               </div>
-              <h3>ZIPLINING</h3>
-              <p>Zoom across the sky in an adrenaline-packed ride!</p>
             </article>
           </div>
 
-          <button class="carousel-arrow next" id="attrNext" aria-label="Next attractions">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 18l6-6-6-6" />
-            </svg>
-          </button>
+          <div class="culinary-footer">
+            <a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer" class="btn-sun-pill magnetic-btn">
+              <span>Explore Full Food Menu</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: A LITTLE WILD. A LOT OF WONDERFUL. ================= -->
+    <section class="section-cream section-story" id="experience">
+      <div class="story-bleed-photo" data-reveal="left">
+        <img src="assets/family-meadow.jpg" alt="Happy family enjoying the sunny outdoors at WildVadi" />
+        <div class="story-photo-fade" aria-hidden="true"></div>
+      </div>
+
+      <div class="container story-grid">
+        <div class="story-spacer" aria-hidden="true"></div>
+
+        <div class="story-content" data-reveal="right">
+          <h2 class="story-heading">
+            <span class="story-line-1">A Little Wild.</span>
+            <span class="story-line-2">A Lot of Wonderful.</span>
+          </h2>
+          <p class="story-desc">
+            Escape the routine and step into a world of adventure, nature and togetherness at WildVadi.
+          </p>
+
+          <div class="story-pillars">
+            <div class="pillar-item" data-reveal="up" style="--delay: 0.08s">
+              <span class="pillar-icon pi-green" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M12 2L6 10h3.5L5 17h5.5v4h3v-4H19l-4.5-7H18L12 2z" />
+                </svg>
+              </span>
+              <strong>Room to<br />Explore</strong>
+            </div>
+
+            <div class="pillar-item" data-reveal="up" style="--delay: 0.16s">
+              <span class="pillar-icon pi-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor">
+                  <path
+                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+              </span>
+              <strong>Moments<br />Together</strong>
+            </div>
+
+            <div class="pillar-item" data-reveal="up" style="--delay: 0.24s">
+              <span class="pillar-icon pi-sun" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round">
+                  <circle cx="12" cy="12" r="4" fill="currentColor" />
+                  <path
+                    d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+                </svg>
+              </span>
+              <strong>Fresh-Air<br />Fun</strong>
+            </div>
+
+            <div class="pillar-item" data-reveal="up" style="--delay: 0.32s">
+              <span class="pillar-icon pi-lime" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path
+                    d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+                </svg>
+              </span>
+              <strong>All Ages<br />Welcome</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="leaf-accent leaf-right" aria-hidden="true">
+        <svg viewBox="0 0 120 130" fill="none">
+          <ellipse cx="75" cy="40" rx="28" ry="12" transform="rotate(-30 75 40)" fill="#6ec038" />
+          <ellipse cx="95" cy="70" rx="26" ry="11" transform="rotate(-10 95 70)" fill="#4d9824" />
+          <ellipse cx="70" cy="92" rx="22" ry="10" transform="rotate(20 70 92)" fill="#7ed145" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 3: ONE PARK. EVERY KIND OF CELEBRATION. ================= -->
+    <section class="section-celebrations" id="outings">
+      <div class="celebrations-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,40 C360,85 1080,0 1440,45 L1440,80 L0,80 Z" fill="#eaf5f4" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="celebrations-header" data-reveal="up">
+          <div class="celebration-title-wrap">
+            <span class="burst burst-left" aria-hidden="true"></span>
+            <h2>One Park. Every Kind of Celebration.</h2>
+            <span class="burst burst-right" aria-hidden="true"></span>
+          </div>
+          <p class="section-sub">Make your special moments even more memorable at WildVadi.</p>
         </div>
 
-        <div class="attraction-dots" id="attrDots" aria-label="Attraction slide indicators"></div>
+        <div class="celebration-grid">
+          <a class="cel-card tilt-card" href="school-college-events.html" data-reveal="up" style="--delay: 0.05s">
+            <div class="cel-img-wrap">
+              <img src="https://www.wildvadi.com/assets/images/school-outings.webp" alt="School Trips at WildVadi" />
+              <div class="card-shine" aria-hidden="true"></div>
+            </div>
+            <div class="cel-bar">
+              <span class="cel-icon" aria-hidden="true">🎓</span>
+              <h3>School Trips</h3>
+            </div>
+          </a>
 
-        <div class="center-cta-wrap">
-          <a href="zones.html" class="btn-amber-pill">
-            View All Zones &rsaquo;
+          <a class="cel-card tilt-card" href="corporate-events.html" data-reveal="up" style="--delay: 0.14s">
+            <div class="cel-img-wrap">
+              <img src="https://www.wildvadi.com/assets/images/corporate-outings.webp"
+                alt="Corporate Outings at WildVadi" />
+              <div class="card-shine" aria-hidden="true"></div>
+            </div>
+            <div class="cel-bar">
+              <span class="cel-icon" aria-hidden="true">💼</span>
+              <h3>Corporate Outings</h3>
+            </div>
+          </a>
+
+          <a class="cel-card tilt-card" href="family-events.html" data-reveal="up" style="--delay: 0.23s">
+            <div class="cel-img-wrap">
+              <img src="https://www.wildvadi.com/assets/images/family-function.webp"
+                alt="Birthdays and Family Celebrations at WildVadi" />
+              <div class="card-shine" aria-hidden="true"></div>
+            </div>
+            <div class="cel-bar">
+              <span class="cel-icon" aria-hidden="true">🎂</span>
+              <h3>Birthdays &amp; Family Celebrations</h3>
+            </div>
+          </a>
+
+          <a class="cel-card tilt-card" href="https://www.wildvadi.com/tickets-offers" target="_blank"
+            rel="noopener noreferrer" data-reveal="up" style="--delay: 0.32s">
+            <div class="cel-img-wrap">
+              <img src="https://www.wildvadi.com/assets/images/gallery/3.jpeg"
+                alt="Friends and Family Fun at WildVadi" />
+              <div class="card-shine" aria-hidden="true"></div>
+            </div>
+            <div class="cel-bar">
+              <span class="cel-icon" aria-hidden="true">👨‍👩‍👧‍👦</span>
+              <h3>Friends &amp; Family Fun</h3>
+            </div>
           </a>
         </div>
       </div>
 
-      <div class="pine-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 130" preserveAspectRatio="none">
-          <path d="M0,75 Q360,25 720,70 T1440,65 L1440,130 L0,130 Z" fill="#78b833" />
-          <g fill="#78b833">
-            <polygon points="85,72 100,34 115,72" />
-            <polygon points="120,70 132,42 144,70" />
-            <polygon points="175,65 193,24 211,65" />
-            <polygon points="215,63 229,33 243,63" />
-            <polygon points="295,62 310,28 325,62" />
-            <polygon points="340,60 358,20 376,60" />
-            <polygon points="560,64 574,34 588,64" />
-            <polygon points="620,66 636,28 652,66" />
-            <polygon points="855,66 890,26 925,66" />
-            <polygon points="884,66 890,46 896,66" fill="#16214b" />
-            <polygon points="945,65 960,32 975,65" />
-            <polygon points="1095,63 1112,26 1129,63" />
-            <polygon points="1145,66 1160,35 1175,66" />
-            <polygon points="1215,68 1234,25 1253,68" />
-            <polygon points="1275,70 1290,38 1305,70" />
-            <polygon points="1340,72 1358,32 1376,72" />
-          </g>
+      <div class="celebrations-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,35 C380,85 960,5 1440,48 L1440,80 L0,80 Z" fill="#fbf7ec" />
         </svg>
       </div>
     </section>
 
-    <!-- ================= SECTION 2: WILDVADI THEME PARK & GALLERY (MEADOW GREEN) ================= -->
-    <section class="section-meadow" id="experience">
-      <svg class="trail-svg meadow-trail" viewBox="0 0 1200 460" fill="none" aria-hidden="true">
-        <path d="M 520 0 C 260 60, 120 160, 210 300 C 280 400, 380 420, 420 460" stroke="rgba(255,255,255,0.42)" stroke-width="2" stroke-dasharray="5 7" />
-      </svg>
-
-      <div class="container meadow-inner">
-        <div class="meadow-left">
-          <div class="camera-badge" aria-hidden="true">
-            <svg viewBox="0 0 36 30" width="34" height="28" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2">
-              <rect x="2" y="6" width="32" height="22" rx="4" />
-              <path d="M11 6l3-4h8l3 4" />
-              <circle cx="18" cy="17" r="5.5" />
-            </svg>
+    <!-- ================= SECTION 4: YOUR DAY AT WILDVADI ================= -->
+    <section class="section-cream section-day" id="plan-day">
+      <div class="container day-layout">
+        <div class="day-left" data-reveal="left">
+          <div class="day-title-row">
+            <span class="day-kicker">9:00 AM – 6:00 PM ITINERARY</span>
+            <h2 class="day-heading">Your Day at WildVadi</h2>
           </div>
 
-          <div class="experience-flex">
-            <div class="stacked-badge" aria-label="Wildvadi Theme Park">
-              <span class="sb-top">Wild</span>
-              <span class="sb-ribbon">THEME PARK</span>
-              <span class="sb-big">Va</span>
-              <span class="sb-big">di</span>
+          <div class="day-trail-wrap">
+            <div class="day-trail-track" aria-hidden="true">
+              <div class="day-trail-fill" id="dayTrailFill"></div>
             </div>
 
-            <div class="experience-copy">
-              <h2>WILDVADI<br />THEME PARK</h2>
-              <p class="age-note">Adventure, Fun &amp; Family Time in One Package</p>
-              <p class="exp-desc">
-                From sky-high rides to serene nature spots, we’ve designed a park that blends adventure, fun, and family time in one thrilling package. Whether you’re here to seek excitement or just relax with your loved ones, Wildvadi promises memories that will last a lifetime.
-              </p>
-              <div class="exp-actions">
-                <a href="zones.html" class="btn-gallery-pill">
-                  <span>EXPLORE ALL ZONES</span>
-                  <span class="pill-arrow">&rsaquo;</span>
-                </a>
+            <div class="day-journey" id="dayJourney">
+              <button type="button" class="journey-step is-lit" data-step="0" aria-pressed="true">
+                <span class="step-time">9:00 AM</span>
+                <div class="step-circle">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                    <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z" />
+                  </svg>
+                </div>
+                <span class="step-label">Arrive &amp;<br />Explore</span>
+              </button>
+
+              <button type="button" class="journey-step" data-step="1" aria-pressed="false">
+                <span class="step-time">11:00 AM</span>
+                <div class="step-circle">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                  </svg>
+                </div>
+                <span class="step-label">Pick Your<br />Thrills</span>
+              </button>
+
+              <button type="button" class="journey-step" data-step="2" aria-pressed="false">
+                <span class="step-time">1:30 PM</span>
+                <div class="step-circle">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" />
+                  </svg>
+                </div>
+                <span class="step-label">Refuel &amp;<br />Relax</span>
+              </button>
+
+              <button type="button" class="journey-step" data-step="3" aria-pressed="false">
+                <span class="step-time">4:30 PM</span>
+                <div class="step-circle">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                    <circle cx="12" cy="13" r="4" />
+                  </svg>
+                </div>
+                <span class="step-label">Take Home<br />Memories</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-spotlight-card" id="daySpotlightCard" aria-live="polite">
+            <span class="spotlight-badge" id="daySpotBadge">01 • WELCOME GATE</span>
+            <p class="spotlight-text" id="daySpotText">
+              Check in, grab your adventure wristband, and stroll into 15+ acres of sunlit greenery in Gurugram.
+            </p>
+          </div>
+        </div>
+
+        <!-- Rustic Wooden WildVadi Signpost -->
+        <div class="day-signpost-wrap" data-reveal="right">
+          <div class="wooden-sign-scene">
+            <div class="sign-foliage-bg" aria-hidden="true">
+              <img src="assets/cta-sunset-forest.jpg" alt="" />
+            </div>
+            <div class="wooden-board sway-gentle">
+              <div class="wood-post"></div>
+              <div class="wood-plank">
+                <span class="wood-nail left"></span>
+                <span class="wood-nail right"></span>
+                <span class="wood-sign-text">WildVadi</span>
               </div>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Tilted Polaroid Photo Gallery Frame -->
-        <div class="meadow-right">
-          <div class="gallery-wrapper">
-            <button class="gal-arrow prev" id="galPrev" aria-label="Previous gallery photo">&#9664;</button>
-            <div class="polaroid-stack">
-              <div class="polaroid-back"></div>
-              <figure class="polaroid-front">
-                <img id="galleryImg" src="https://www.wildvadi.com/assets/images/gallery/1.jpeg" alt="WildVadi Adventure Gallery" />
-                <figcaption id="galleryCaption">Sky-High Thrills &amp; Park Views</figcaption>
-              </figure>
-            </div>
-            <button class="gal-arrow next" id="galNext" aria-label="Next gallery photo">&#9654;</button>
-          </div>
+    <!-- ================= SECTION 5: REAL MOMENTS. REAL WILDVADI. ================= -->
+    <section class="section-moments" id="gallery" aria-label="WildVadi Real Moments Gallery">
+      <div class="moments-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,45 C320,95 720,0 1100,52 C1280,78 1380,42 1440,24 L1440,90 L0,90 Z" fill="#184a27" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <h2 class="moments-heading" data-reveal="up">Real Moments. Real WildVadi.</h2>
+
+        <div class="polaroid-fan" id="polaroidFan">
+          <button type="button" class="polaroid-tile" data-index="0" style="--tilt: -3.2deg; --delay: 0.05s"
+            aria-label="Expand photo: Sky-High Thrills">
+            <img src="https://www.wildvadi.com/assets/images/gallery/1.jpeg" alt="Guests enjoying WildVadi park" />
+          </button>
+          <button type="button" class="polaroid-tile" data-index="1" style="--tilt: 2.4deg; --delay: 0.12s"
+            aria-label="Expand photo: Ziplining Adventure">
+            <img src="https://www.wildvadi.com/assets/images/opt/Ziplining.webp"
+              alt="Ziplining high above the trees at WildVadi" />
+          </button>
+          <button type="button" class="polaroid-tile" data-index="2" style="--tilt: -1.6deg; --delay: 0.19s"
+            aria-label="Expand photo: Splash Zone Fun">
+            <img src="https://www.wildvadi.com/assets/images/final-splash-zone.jpg"
+              alt="Kids splashing in the pool at WildVadi" />
+          </button>
+          <button type="button" class="polaroid-tile" data-index="3" style="--tilt: 2.8deg; --delay: 0.26s"
+            aria-label="Expand photo: ATV Trail Ride">
+            <img src="https://www.wildvadi.com/assets/images/opt/tripp.webp"
+              alt="Friends on an off-road ride at WildVadi" />
+          </button>
+          <button type="button" class="polaroid-tile" data-index="4" style="--tilt: -2.4deg; --delay: 0.33s"
+            aria-label="Expand photo: Climbing & Action">
+            <img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp"
+              alt="Action games and climbing at WildVadi" />
+          </button>
         </div>
       </div>
 
-      <div class="blue-wave-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-          <path d="M0,30 C320,125 680,10 1050,65 C1240,95 1360,55 1440,35 L1440,120 L0,120 Z" fill="#132c46" />
+      <div class="moments-wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,30 C360,92 780,8 1150,55 C1310,76 1390,45 1440,28 L1440,90 L0,90 Z" fill="#fbf7ec" />
         </svg>
       </div>
     </section>
 
-    <!-- ================= SECTION 2.5: CREATIVE BIG ACTIVITY GALLERY & 3D SLIDER ================= -->
-    <section class="section-big-gallery" id="gallery" aria-label="WildVadi Activity Gallery">
-      <div class="gallery-aurora-glow" aria-hidden="true"></div>
-
+    <!-- ================= SECTION 5.5: BIG ADVENTURE GALLERY WITH SCROLL ANIMATIONS ================= -->
+    <section class="section-cream section-big-gallery-v2" id="big-gallery" aria-label="Explore WildVadi Photo Gallery">
       <div class="container">
-        <div class="section-icon" aria-hidden="true">
-          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="rgba(255,213,79,0.9)" stroke-width="2.2">
-            <rect x="4" y="8" width="32" height="24" rx="5" />
-            <circle cx="14" cy="17" r="3" />
-            <path d="M6 28l8-7 6 5 5-4 9 7" stroke-linejoin="round" />
-          </svg>
+        <div class="big-gal-header" data-reveal="up">
+          <span class="big-gal-kicker">CAPTURED IN THE WILD</span>
+          <h2>Explore Every Corner of WildVadi</h2>
+          <p>From sky-high ziplines to poolside splashes — scroll through our favorite park moments.</p>
+
+          <div class="big-gal-filters" id="bigGalFilters" role="tablist" aria-label="Filter gallery photos">
+            <button type="button" class="gal-filter-btn is-active" data-cat="all" role="tab" aria-selected="true">All Moments (16)</button>
+            <button type="button" class="gal-filter-btn" data-cat="thrills" role="tab" aria-selected="false">Sky &amp; Thrills</button>
+            <button type="button" class="gal-filter-btn" data-cat="splash" role="tab" aria-selected="false">Splash &amp; Play</button>
+            <button type="button" class="gal-filter-btn" data-cat="groups" role="tab" aria-selected="false">Groups &amp; Nature</button>
+          </div>
         </div>
 
-        <p class="section-kicker">CAPTURED THRILLS &amp; MEMORIES</p>
-        <h2 class="section-heading">ACTIVITY GALLERY</h2>
-
-        <!-- 3D Perspective Big Spotlight Slider -->
-        <div class="spotlight-slider-wrap">
-          <button type="button" class="stage-nav-btn prev" id="bigGalPrev" aria-label="Previous gallery image">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M15 18l-6-6 6-6" />
-            </svg>
+        <div class="big-gal-bento" id="bigGalGrid">
+          <button type="button" class="bento-item is-tall" data-cat="thrills" data-gal-idx="0" style="--g-delay: 0.04s">
+            <img src="assets/hero-zipline.jpg" alt="Flying Fox zipline above the trees" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Sky &amp; Thrills</span><strong>Flying Fox Zipline</strong></div>
           </button>
 
-          <div class="spotlight-stage" id="spotlightStage">
-            <!-- Left 3D Peek -->
-            <button type="button" class="stage-peek peek-prev" id="peekPrevBtn" aria-label="Select previous photo">
-              <img id="peekPrevImg" src="https://www.wildvadi.com/assets/images/gallery/15.jpeg" alt="Previous highlight" />
+          <button type="button" class="bento-item" data-cat="splash" data-gal-idx="1" style="--g-delay: 0.1s">
+            <img src="assets/adv-action-play.jpg" alt="Kids playing on colorful outdoor slides" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Splash &amp; Play</span><strong>Action &amp; Play Zone</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="splash" data-gal-idx="2" style="--g-delay: 0.16s">
+            <img src="https://www.wildvadi.com/assets/images/final-splash-zone.jpg" alt="Splash Zone water park fun" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Splash &amp; Play</span><strong>Splash Zone Pool</strong></div>
+          </button>
+
+          <button type="button" class="bento-item is-tall" data-cat="groups" data-gal-idx="3" style="--g-delay: 0.22s">
+            <img src="assets/cta-sunset-forest.jpg" alt="Sunset over WildVadi adventure towers" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Groups &amp; Nature</span><strong>Golden Hour Canopy</strong></div>
+          </button>
+
+          <button type="button" class="bento-item is-wide" data-cat="groups" data-gal-idx="4" style="--g-delay: 0.08s">
+            <img src="assets/family-meadow.jpg" alt="Family relaxing on the sunny lawn" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Groups &amp; Nature</span><strong>Family Meadow Picnic</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="thrills" data-gal-idx="5" style="--g-delay: 0.14s">
+            <img src="https://www.wildvadi.com/assets/images/opt/Ziplining.webp" alt="High ropes and ziplining adventure" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Sky &amp; Thrills</span><strong>High Ropes Course</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="thrills" data-gal-idx="6" style="--g-delay: 0.2s">
+            <img src="https://www.wildvadi.com/assets/images/opt/tripp.webp" alt="Off-road ATV trail ride" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Sky &amp; Thrills</span><strong>ATV Trailblazer</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="thrills" data-gal-idx="7" style="--g-delay: 0.06s">
+            <img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp" alt="Outdoor paintball arena" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Sky &amp; Thrills</span><strong>Paintball Arena</strong></div>
+          </button>
+
+          <button type="button" class="bento-item is-wide" data-cat="splash" data-gal-idx="8" style="--g-delay: 0.12s">
+            <img src="assets/kids-painted-hands.jpg" alt="Kids celebrating with colorful painted hands" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Splash &amp; Play</span><strong>Creative Kids Carnival</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="groups" data-gal-idx="9" style="--g-delay: 0.18s">
+            <img src="https://www.wildvadi.com/assets/images/school-outings.webp" alt="School picnic celebration" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Groups &amp; Nature</span><strong>School Trips</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="groups" data-gal-idx="10" style="--g-delay: 0.24s">
+            <img src="https://www.wildvadi.com/assets/images/corporate-outings.webp" alt="Corporate team outing" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Groups &amp; Nature</span><strong>Corporate Team Day</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="groups" data-gal-idx="11" style="--g-delay: 0.08s">
+            <img src="https://www.wildvadi.com/assets/images/family-function.webp" alt="Family celebration at WildVadi" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Groups &amp; Nature</span><strong>Birthday Bashes</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="splash" data-gal-idx="12" style="--g-delay: 0.14s">
+            <img src="https://www.wildvadi.com/assets/images/gallery/6.jpeg" alt="Rain dance and splash party" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Splash &amp; Play</span><strong>Rain Dance Party</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="groups" data-gal-idx="13" style="--g-delay: 0.2s">
+            <img src="https://www.wildvadi.com/assets/images/gallery/3.jpeg" alt="Friends enjoying outdoor games" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Groups &amp; Nature</span><strong>Friends &amp; Games</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="thrills" data-gal-idx="14" style="--g-delay: 0.26s">
+            <img src="https://www.wildvadi.com/assets/images/gallery/1.jpeg" alt="Park thrills and attractions" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Sky &amp; Thrills</span><strong>Park Highlights</strong></div>
+          </button>
+
+          <button type="button" class="bento-item" data-cat="groups" data-gal-idx="15" style="--g-delay: 0.3s">
+            <img src="https://www.wildvadi.com/assets/images/gallery/5.jpeg" alt="Team bonding at WildVadi" loading="lazy" />
+            <div class="bento-overlay"><span class="bento-tag">Groups &amp; Nature</span><strong>Group Adventures</strong></div>
+          </button>
+        </div>
+
+        <div class="big-gal-footer" data-reveal="up">
+          <a href="gallery.html" class="btn-sun-pill magnetic-btn">
+            <span>View Full Park Gallery</span>
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 6: REAL PEOPLE. REAL EXPERIENCES. ================= -->
+    <section class="section-cream section-testimonials" id="reviews">
+      <div class="container">
+        <div class="testimonials-header" data-reveal="up">
+          <span class="reviews-kicker">VERIFIED GOOGLE &amp; TRIPADVISOR GUEST RATINGS</span>
+          <h2>Real People. Real Experiences.</h2>
+          <div class="lined-sub">
+            <span class="sub-line" aria-hidden="true"></span>
+            <p>Don't just take our word for it!</p>
+            <span class="sub-line" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <!-- Dual Platform Switcher + Write a Review CTA -->
+        <div class="reviews-platform-bar" data-reveal="up">
+          <div class="platform-pills" role="tablist" aria-label="Filter reviews by platform">
+            <button type="button" class="plat-pill is-active" data-plat="all" role="tab" aria-selected="true">
+              <span class="plat-dot"></span>
+              <strong>All Reviews</strong>
+              <small>(7 Featured)</small>
             </button>
 
-            <!-- Giant Center Highlighted Photo -->
-            <div class="stage-main-card">
-              <div class="stage-top-bar">
-                <span class="stage-counter" id="stageCounter">01 / 20</span>
-                <div class="stage-controls-mini">
-                  <button type="button" class="mini-ctrl-btn" id="galAutoBtn" aria-pressed="true" title="Pause or resume auto-slide">&#10074;&#10074; Auto</button>
-                  <button type="button" class="mini-ctrl-btn" id="galZoomBtn" title="View fullscreen">&#x26F6; Zoom</button>
+            <button type="button" class="plat-pill" data-plat="google" role="tab" aria-selected="false">
+              <img src="https://www.wildvadi.com/assets/images/google/google-rating.png" alt="Google" />
+              <div>
+                <strong>4.6 ★★★★★</strong>
+                <small>(63 reviews)</small>
+              </div>
+            </button>
+
+            <button type="button" class="plat-pill" data-plat="tripadvisor" role="tab" aria-selected="false">
+              <img src="https://www.wildvadi.com/assets/images/google/tripads.png" alt="Tripadvisor" />
+              <div>
+                <strong>5.0 ★★★★★</strong>
+                <small>(3 reviews)</small>
+              </div>
+            </button>
+          </div>
+
+          <a id="writeReviewBtn" href="https://shorturl.at/1l2ru" target="_blank" rel="noopener noreferrer"
+            class="btn-write-rev">
+            <span>Write a Review</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="testimonials-layout">
+          <div class="testimonial-carousel-wrap" data-reveal="left">
+            <div class="testimonial-card-shell">
+              <button type="button" class="rev-arrow prev" id="revPrev" aria-label="Previous review">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+
+              <div class="testimonial-card-inner">
+                <div class="platform-summary-col" id="platformSummaryCol">
+                  <a class="score-badge-box" id="scoreBadgeLink" href="https://shorturl.at/1l2ru" target="_blank"
+                    rel="noopener noreferrer">
+                    <img id="scorePlatLogo" src="https://www.wildvadi.com/assets/images/google/google-rating.png"
+                      alt="Google" class="g-logo" />
+                    <div class="g-score-row">
+                      <strong id="scorePlatNum">4.6</strong>
+                      <span class="g-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                    </div>
+                    <small id="scorePlatCount">Based on 63 Google reviews</small>
+                  </a>
+
+                  <div class="mini-trip-pill" id="miniTripPill">
+                    <img src="https://www.wildvadi.com/assets/images/google/tripads.png" alt="Tripadvisor" />
+                    <span><strong>5.0 ★</strong> TripAdvisor</span>
+                  </div>
+                </div>
+
+                <div class="review-divider-v" aria-hidden="true"></div>
+
+                <div class="review-slide-col" id="reviewSlideBox">
+                  <div class="review-top-meta">
+                    <span class="review-platform-tag" id="reviewPlatformTag">Google Review</span>
+                    <span class="review-date" id="reviewDate">5 months ago</span>
+                  </div>
+                  <h3 class="review-headline" id="reviewHeadline" hidden></h3>
+                  <p class="review-quote" id="reviewQuote"></p>
+                  <div class="review-author-row">
+                    <div class="review-avatar" id="reviewAvatar">S</div>
+                    <div>
+                      <span class="review-author-name" id="reviewAuthor">Shruti Agarwal</span>
+                      <span class="review-stars-inline" aria-label="5 out of 5 stars">★★★★★</span>
+                    </div>
+                    <div class="review-verified-logo" id="reviewVerifiedLogo"></div>
+                  </div>
                 </div>
               </div>
-              <img id="stageMainImg" src="https://www.wildvadi.com/assets/images/gallery/1.jpeg" alt="WildVadi Adventure Park Moment" />
-              <div class="stage-caption-bar">
-                <span class="stage-tag" id="stageTag">Adventure Zone</span>
-                <h3 id="stageTitle">Sky-High Thrills at WildVadi</h3>
-              </div>
+
+              <button type="button" class="rev-arrow next" id="revNext" aria-label="Next review">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
             </div>
 
-            <!-- Right 3D Peek -->
-            <button type="button" class="stage-peek peek-next" id="peekNextBtn" aria-label="Select next photo">
-              <img id="peekNextImg" src="https://www.wildvadi.com/assets/images/gallery/2.jpeg" alt="Next highlight" />
-            </button>
+            <div class="review-dots" id="reviewDots" role="tablist" aria-label="Review slides"></div>
           </div>
 
-          <button type="button" class="stage-nav-btn next" id="bigGalNext" aria-label="Next gallery image">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 18l6-6-6-6" />
+          <div class="testimonial-photo-col" data-reveal="right">
+            <div class="happy-kids-bleed">
+              <img src="assets/kids-painted-hands.jpg" alt="Happy kids having fun at WildVadi" />
+              <div class="kids-photo-fade" aria-hidden="true"></div>
+              <div class="kids-trust-badge">
+                <strong>98%</strong>
+                <span>Happy Visitors</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 7: EVERYTHING YOU NEED TO KNOW (FAQs) ================= -->
+    <section class="section-cream section-faqs" id="faq">
+      <div class="container faq-grid-layout">
+        <div class="faq-sign-col" data-reveal="left">
+          <div class="wooden-sign-scene faq-sign-scene">
+            <div class="sign-foliage-bg" aria-hidden="true">
+              <img src="assets/cta-sunset-forest.jpg" alt="" />
+            </div>
+            <div class="wooden-board sway-gentle">
+              <div class="wood-post"></div>
+              <div class="wood-plank faq-plank">
+                <span class="wood-nail left"></span>
+                <span class="wood-nail right"></span>
+                <span class="wood-sign-text">FAQs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-content-col" data-reveal="right">
+          <h2 class="faq-heading">Everything You Need to Know</h2>
+
+          <div class="faq-cards-2x2">
+            <details class="faq-pill-card">
+              <summary>
+                <span>Where is WildVadi located?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>WildVadi is on Golf Course Extension Road, Sector 59, Bandhwari, Gurugram, Haryana 122002.</p>
+              </div>
+            </details>
+
+            <details class="faq-pill-card">
+              <summary>
+                <span>How to book tickets?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Visit our <a href="https://www.wildvadi.com/tickets-offers" target="_blank"
+                    rel="noopener noreferrer">tickets and offers page</a> to book online in seconds.</p>
+              </div>
+            </details>
+
+            <details class="faq-pill-card">
+              <summary>
+                <span>Which age groups can visit?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>WildVadi welcomes guests of all ages with dedicated attractions for kids, families, and
+                  thrill-seekers.</p>
+              </div>
+            </details>
+
+            <details class="faq-pill-card">
+              <summary>
+                <span>Is food available at the park?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Yes! Explore our <a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank"
+                    rel="noopener noreferrer">Culinary Safari food menu</a> for fresh meals and snacks.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 8: BOTTOM CTA BANNER ================= -->
+    <section class="section-bottom-cta" id="contact">
+      <div class="cta-bg-wrap" aria-hidden="true">
+        <img src="assets/cta-sunset-forest.jpg" alt="" class="cta-bg-img" />
+        <div class="cta-sun-flare"></div>
+        <div class="cta-forest-scrim"></div>
+      </div>
+
+      <div class="cta-top-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+          <path d="M0,0 L1440,0 L1440,35 C1060,75 420,10 0,48 Z" fill="#fbf7ec" />
+        </svg>
+      </div>
+
+      <div class="container cta-inner" data-reveal="up">
+        <h2>Ready to Go a Little <span class="cta-wild-script">Wild?</span></h2>
+        <div class="cta-btn-row">
+          <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer"
+            class="btn-sun-pill magnetic-btn">
+            <span>Book Tickets</span>
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
             </svg>
-          </button>
-        </div>
-
-        <!-- All Images Big Highlighted Grid / Filmstrip Showcase -->
-        <div class="all-gallery-header">
-          <h3>All Park Moments (Click Any Photo to Highlight)</h3>
-          <span class="all-count-pill">20 Highlighted Photos</span>
-        </div>
-
-        <div class="all-gallery-grid" id="allGalleryGrid"></div>
-      </div>
-
-      <div class="blue-wave-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-          <path d="M0,45 C360,120 720,10 1080,68 C1260,98 1370,55 1440,35 L1440,120 L0,120 Z" fill="#2a82c9" />
-        </svg>
-      </div>
-    </section>
-
-    <!-- ================= SECTION 3: PLAN YOUR NEXT DAY OUTING + SCHEDULE (OCEAN BLUE) ================= -->
-    <section class="section-schedule" id="outings">
-      <svg class="trail-svg schedule-trail" viewBox="0 0 1200 760" fill="none" aria-hidden="true">
-        <path d="M 380 0 C 540 120, 1080 180, 1040 480 C 1010 640, 860 720, 740 760" stroke="rgba(255,255,255,0.35)" stroke-width="2" stroke-dasharray="5 7" />
-      </svg>
-
-      <div class="container">
-        <div class="section-icon" aria-hidden="true">
-          <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="2">
-            <rect x="4" y="8" width="32" height="28" rx="4" />
-            <path d="M4 16h32M12 4v6M28 4v6" />
-            <circle cx="20" cy="25" r="2.5" fill="rgba(255,255,255,0.85)" />
-          </svg>
-        </div>
-
-        <p class="section-kicker">GROUP PACKAGES &amp; CELEBRATIONS</p>
-        <h2 class="section-heading">Plan your next day outing or celebration with us!</h2>
-
-        <!-- Creative Story-Cards for School, Corporate & Family Outings -->
-        <div class="outings-cards-grid">
-          <article class="outing-story-card">
-            <div class="outing-img-box">
-              <img src="https://www.wildvadi.com/assets/images/school-outings.webp" alt="School Bookings at WildVadi" />
-              <span class="outing-chip">School &amp; College</span>
-            </div>
-            <div class="outing-body">
-              <span class="outing-sub">An Educational Adventure Awaits!</span>
-              <h3>School Bookings</h3>
-              <p>Book your school or college outing today for an unforgettable day of learning and fun at Wildvadi. A fantastic day out filled with fun and learning.</p>
-              <a href="https://www.wildvadi.com/group-booking/school" target="_blank" rel="noopener noreferrer" class="btn-outing">Book Now &rarr;</a>
-            </div>
-          </article>
-
-          <article class="outing-story-card featured-outing">
-            <div class="outing-img-box">
-              <img src="https://www.wildvadi.com/assets/images/corporate-outings.webp" alt="Corporate Event at WildVadi" />
-              <span class="outing-chip">Team Building</span>
-            </div>
-            <div class="outing-body">
-              <span class="outing-sub">Bond and Thrive Together!</span>
-              <h3>Corporate Event</h3>
-              <p>Plan your corporate outing at Wildvadi for an exciting blend of team-building and adventure. Strengthen bonds with thrilling activities and team-building experiences.</p>
-              <a href="https://www.wildvadi.com/group-booking/corporate-events" target="_blank" rel="noopener noreferrer" class="btn-outing">Book Now &rarr;</a>
-            </div>
-          </article>
-
-          <article class="outing-story-card">
-            <div class="outing-img-box">
-              <img src="https://www.wildvadi.com/assets/images/family-function.webp" alt="Family Function at WildVadi" />
-              <span class="outing-chip">Birthdays &amp; Events</span>
-            </div>
-            <div class="outing-body">
-              <span class="outing-sub">Celebrate with Wildvadi Magic!</span>
-              <h3>Family Function</h3>
-              <p>Host your birthday party, wedding, or family event at Wildvadi for a truly special celebration filled with fun in a vibrant and lively atmosphere.</p>
-              <a href="https://www.wildvadi.com/group-booking/family-events" target="_blank" rel="noopener noreferrer" class="btn-outing">Book Now &rarr;</a>
-            </div>
-          </article>
-        </div>
-
-        <!-- Compact Tickets & Park Timings Strip -->
-        <div class="tickets-outings-strip">
-          <div class="ticket-pill">
-            <span class="t-label">Kids (&lt; 4 ft)</span>
-            <strong class="t-price">₹799</strong>
-          </div>
-          <div class="ticket-pill featured">
-            <span class="t-label">Adults</span>
-            <strong class="t-price">₹1,399</strong>
-          </div>
-          <div class="ticket-pill">
-            <span class="t-label">Sr. Citizen (60+)</span>
-            <strong class="t-price">₹1,199</strong>
-          </div>
-          <div class="outings-links">
-            <span class="timing-pill">Open Mon–Sun: 9:00 AM – 6:00 PM</span>
-            <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer" class="offers-highlight">50% Pre-Book Offer*</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pine-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 130" preserveAspectRatio="none">
-          <path d="M0,85 Q380,30 740,75 T1440,65 L1440,130 L0,130 Z" fill="#78b833" />
-          <g fill="#78b833">
-            <polygon points="105,74 120,38 135,74" />
-            <polygon points="150,70 164,40 178,70" />
-            <polygon points="270,63 288,24 306,63" />
-            <polygon points="325,62 340,32 355,62" />
-            <polygon points="590,68 606,30 622,68" />
-            <polygon points="650,70 664,42 678,70" />
-            <polygon points="940,65 958,28 976,65" />
-            <polygon points="1080,62 1094,35 1108,62" />
-            <polygon points="1220,64 1240,22 1260,64" />
-            <polygon points="1280,66 1295,38 1310,66" />
-          </g>
-        </svg>
-      </div>
-    </section>
-
-    <!-- ================= SECTION 4: CREATIVE REVIEWS SHOWCASE (GOOGLE + TRIPADVISOR) ================= -->
-    <section class="section-reviews" id="reviews">
-      <div class="floating-clouds" aria-hidden="true">
-        <div class="dec-cloud dc-left"></div>
-        <div class="dec-cloud dc-right"></div>
-      </div>
-
-      <div class="container reviews-inner">
-        <p class="section-kicker dark-kicker">VERIFIED GOOGLE &amp; TRIPADVISOR GUEST RATINGS</p>
-        <h2 class="section-heading dark-heading">See What the Fun Experts Say!</h2>
-
-        <!-- Creative Rating Summary Bar + Interactive Platform Switcher -->
-        <div class="reviews-control-bar">
-          <div class="platform-badges">
-            <button type="button" class="platform-tab active" data-filter="google">
-              <img src="https://www.wildvadi.com/assets/images/google/google-rating.png" alt="Google" class="plat-logo" />
-              <div class="plat-score">
-                <strong>4.6 ★★★★★</strong>
-                <span>(63 reviews)</span>
-              </div>
-            </button>
-
-            <button type="button" class="platform-tab" data-filter="tripadvisor">
-              <img src="https://www.wildvadi.com/assets/images/google/tripads.png" alt="Tripadvisor" class="plat-logo" />
-              <div class="plat-score">
-                <strong>5.0 ★★★★★</strong>
-                <span>(3 reviews)</span>
-              </div>
-            </button>
-
-            <button type="button" class="platform-tab" data-filter="all">
-              <div class="plat-score">
-                <strong>All Reviews</strong>
-                <span>7 Featured</span>
-              </div>
-            </button>
-          </div>
-
-          <div class="review-actions-right">
-            <a id="writeReviewBtn" href="https://shorturl.at/1l2ru" target="_blank" rel="noopener noreferrer" class="btn-write-review">
-              Write a Review
-            </a>
-          </div>
-        </div>
-
-        <!-- Creative Cloud Review Cards (Populated with exact WildVadi Google + TripAdvisor reviews) -->
-        <div class="cloud-reviews-grid" id="reviewsGrid"></div>
-
-        <div class="center-cta-wrap">
-          <a id="viewAllReviewsBtn" href="https://shorturl.at/1l2ru" target="_blank" rel="noopener noreferrer" class="btn-amber-pill">
-            View All Reviews &rsaquo;
           </a>
-        </div>
-      </div>
-
-      <!-- Wave Transition into Night Deep Blogs & Socials -->
-      <div class="night-wave-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-          <path d="M0,45 C360,120 740,5 1120,65 C1290,92 1380,60 1440,40 L1440,120 L0,120 Z" fill="#16214b" />
-        </svg>
-      </div>
-    </section>
-
-    <!-- ================= SECTION 5: LATEST BLOGS & SOCIAL MEDIA POSTS ================= -->
-    <section class="section-blogs-social" id="blogs">
-      <div class="container">
-        <p class="section-kicker">STORIES, SAFETY TIPS &amp; GUIDES</p>
-        <h2 class="section-heading">Latest Blogs</h2>
-
-        <div class="blogs-grid">
-          <a href="https://www.wildvadi.com/blogs/adventure-park-in-gurgaon-ticket-price-offers-activities-reviews" target="_blank" rel="noopener noreferrer" class="blog-card">
-            <div class="blog-thumb">
-              <img src="https://www.wildvadi.com/assets/images/blog/wildvadi-gurgaon-thrills-games-non-stop-fun.jpeg" alt="Adventure Park in Gurgaon" loading="lazy" />
-              <span class="blog-date">Sep 09, 2025</span>
-            </div>
-            <div class="blog-body">
-              <h3>Adventure Park in Gurgaon: Ticket Price, Offers, Activities &amp; Reviews</h3>
-              <span class="blog-read">Read More &rarr;</span>
-            </div>
-          </a>
-
-          <a href="https://www.wildvadi.com/blogs/a-day-at-wildvadi-what-different-age-groups-can-expect" target="_blank" rel="noopener noreferrer" class="blog-card">
-            <div class="blog-thumb">
-              <img src="https://www.wildvadi.com/assets/images/blog/wildvadi-a-day-of-fun-for-every-age-group.jpeg" alt="A Day at WildVadi" loading="lazy" />
-              <span class="blog-date">Aug 27, 2025</span>
-            </div>
-            <div class="blog-body">
-              <h3>A Day at WildVadi: What Different Age Groups Can Expect</h3>
-              <span class="blog-read">Read More &rarr;</span>
-            </div>
-          </a>
-
-          <a href="https://www.wildvadi.com/blogs/why-outdoor-learning-is-essential-plan-your-next-school-outing-at-wildvadi" target="_blank" rel="noopener noreferrer" class="blog-card">
-            <div class="blog-thumb">
-              <img src="https://www.wildvadi.com/assets/images/blog/7/banner.webp" alt="School Outing at Wildvadi" loading="lazy" />
-              <span class="blog-date">Aug 12, 2025</span>
-            </div>
-            <div class="blog-body">
-              <h3>Why Outdoor Learning is Essential: Plan Your Next School Outing at Wildvadi</h3>
-              <span class="blog-read">Read More &rarr;</span>
-            </div>
-          </a>
-
-          <a href="https://www.wildvadi.com/blogs/adventure-park-safety-tips-for-first-time-visitors" target="_blank" rel="noopener noreferrer" class="blog-card">
-            <div class="blog-thumb">
-              <img src="https://www.wildvadi.com/assets/images/blog/safety-first-adventure-next-tips-to-follow.webp" alt="Adventure Park Safety Tips" loading="lazy" />
-              <span class="blog-date">Jul 29, 2025</span>
-            </div>
-            <div class="blog-body">
-              <h3>Adventure Park Safety Tips for First-Time Visitors</h3>
-              <span class="blog-read">Read More &rarr;</span>
-            </div>
-          </a>
-
-          <a href="https://www.wildvadi.com/blogs/rain-dance-to-ziplining-5-reasons-wildvadi-is-your-summer-bucket-list-spot" target="_blank" rel="noopener noreferrer" class="blog-card">
-            <div class="blog-thumb">
-              <img src="https://www.wildvadi.com/assets/images/blog/wildvadi-summers-rain-rides-repeatable-fun.jpeg" alt="Rain Dance to Ziplining" loading="lazy" />
-              <span class="blog-date">Jul 08, 2025</span>
-            </div>
-            <div class="blog-body">
-              <h3>Rain Dance to Ziplining: 5 Reasons WildVadi Is Your Summer Bucket List Spot</h3>
-              <span class="blog-read">Read More &rarr;</span>
-            </div>
-          </a>
-
-          <a href="https://www.wildvadi.com/blogs/how-a-day-at-wildvadi-can-boost-morale-and-productivity-back-at-work" target="_blank" rel="noopener noreferrer" class="blog-card">
-            <div class="blog-thumb">
-              <img src="https://www.wildvadi.com/assets/images/blog/5/break-the-routine-boost-the-team-corporate-day-out-at-wildvadi.jpeg" alt="Corporate Day Out at WildVadi" loading="lazy" />
-              <span class="blog-date">Jul 03, 2025</span>
-            </div>
-            <div class="blog-body">
-              <h3>How a Day at Wildvadi Can Boost Morale and Productivity Back at Work?</h3>
-              <span class="blog-read">Read More &rarr;</span>
-            </div>
-          </a>
-        </div>
-
-        <div class="center-cta-wrap">
-          <a href="blogs.html" class="btn-amber-pill">
-            View All Post &rsaquo;
-          </a>
-        </div>
-
-        <!-- Social Media Video Reels -->
-        <div class="social-reels-block">
-          <p class="section-kicker">REELS &amp; PARK HIGHLIGHTS</p>
-          <h2 class="section-heading">Social Media Posts</h2>
-
-          <div class="reels-grid">
-            <button type="button" class="reel-card" data-video="9BowJnw81CU" aria-label="Play WildVadi video 1">
-              <img src="https://img.youtube.com/vi/9BowJnw81CU/hqdefault.jpg" alt="WildVadi Highlight Video 1" loading="lazy" />
-              <span class="play-orb">&#9654;</span>
-            </button>
-            <button type="button" class="reel-card" data-video="68LgFJXZxzU" aria-label="Play WildVadi video 2">
-              <img src="https://img.youtube.com/vi/68LgFJXZxzU/hqdefault.jpg" alt="WildVadi Highlight Video 2" loading="lazy" />
-              <span class="play-orb">&#9654;</span>
-            </button>
-            <button type="button" class="reel-card" data-video="L1vOlTEmUfM" aria-label="Play WildVadi video 3">
-              <img src="https://img.youtube.com/vi/L1vOlTEmUfM/hqdefault.jpg" alt="WildVadi Highlight Video 3" loading="lazy" />
-              <span class="play-orb">&#9654;</span>
-            </button>
-            <button type="button" class="reel-card" data-video="q5SFw3Ru4WQ" aria-label="Play WildVadi video 4">
-              <img src="https://img.youtube.com/vi/q5SFw3Ru4WQ/hqdefault.jpg" alt="WildVadi Highlight Video 4" loading="lazy" />
-              <span class="play-orb">&#9654;</span>
-            </button>
-            <button type="button" class="reel-card" data-video="JOmfi2ZGNfA" aria-label="Play WildVadi video 5">
-              <img src="https://img.youtube.com/vi/JOmfi2ZGNfA/hqdefault.jpg" alt="WildVadi Highlight Video 5" loading="lazy" />
-              <span class="play-orb">&#9654;</span>
-            </button>
-            <button type="button" class="reel-card" data-video="BasQlGmepXI" aria-label="Play WildVadi video 6">
-              <img src="https://img.youtube.com/vi/BasQlGmepXI/hqdefault.jpg" alt="WildVadi Highlight Video 6" loading="lazy" />
-              <span class="play-orb">&#9654;</span>
-            </button>
-          </div>
-
-          <div class="center-cta-wrap">
-            <a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer" class="btn-amber-pill">
-              View All Post &rsaquo;
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CONTACT & ADVENTURE CTA BANNER ================= -->
-    <section class="section-contact-banner" id="contact">
-      <div class="container contact-banner-card">
-        <div>
-          <h2>Adventure Awaits at NCR's Biggest Theme Park!</h2>
-          <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
-        </div>
-        <div class="contact-details-box">
-          <p><strong>Address:</strong> Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana - 122002.</p>
-          <p><strong>Phone:</strong> <a href="tel:+919599595678">+91 959 959 5678</a> &bull; <strong>Email:</strong> <a href="mailto:info@wildvadi.com">info@wildvadi.com</a></p>
-        </div>
-        <div class="contact-cta-btns">
-          <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer" class="btn-amber-pill">Book Now &rsaquo;</a>
+          <a href="group-booking.html" class="btn-forest-glass">Enquire for Group Visit</a>
         </div>
       </div>
     </section>
@@ -663,18 +1028,20 @@
           <li><a href="zones.html">Zones</a></li>
           <li><a href="wildvadi.html">Wildvadi</a></li>
           <li><a href="gallery.html">Gallery</a></li>
-          <li><a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer">Tickets &amp; Offers</a></li>
-          <li><a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer">Food Menu</a></li>
+          <li><a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer">Tickets &amp;
+              Offers</a></li>
+          <li><a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer">Food
+              Menu</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h4>Services</h4>
         <ul>
-          <li><a href="group-booking.html#school">School Picnics</a></li>
-          <li><a href="group-booking.html#family">Birthday Celebrations</a></li>
-          <li><a href="group-booking.html">Corporate Parties</a></li>
-          <li><a href="group-booking.html#school">College Outings</a></li>
+          <li><a href="school-college-events.html">School Picnics</a></li>
+          <li><a href="family-events.html">Birthday Celebrations</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="school-college-events.html">College Outings</a></li>
         </ul>
       </div>
 
@@ -685,23 +1052,30 @@
           <li><a href="blogs.html">Blogs</a></li>
           <li><a href="contact.html">Contact Us</a></li>
           <li><a href="https://www.wildvadi.com/faq" target="_blank" rel="noopener noreferrer">FAQs</a></li>
-          <li><a href="https://www.wildvadi.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms and Conditions</a></li>
-          <li><a href="https://www.wildvadi.com/safety-policies" target="_blank" rel="noopener noreferrer">Safety Policies</a></li>
-          <li><a href="https://www.wildvadi.com/dmrc" target="_blank" rel="noopener noreferrer">DMRC</a> / <a href="https://www.wildvadi.com/taxi" target="_blank" rel="noopener noreferrer">Taxi</a></li>
+          <li><a href="https://www.wildvadi.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms
+              and Conditions</a></li>
+          <li><a href="https://www.wildvadi.com/safety-policies" target="_blank" rel="noopener noreferrer">Safety
+              Policies</a></li>
+          <li><a href="https://www.wildvadi.com/dmrc" target="_blank" rel="noopener noreferrer">DMRC</a> / <a
+              href="https://www.wildvadi.com/taxi" target="_blank" rel="noopener noreferrer">Taxi</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h4>Follow Us</h4>
         <ul>
-          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank"
+              rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank"
+              rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana - 122002.</p>
+      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana -
+        122002.</p>
     </div>
   </footer>
 
@@ -710,22 +1084,15 @@
     <div class="video-modal-backdrop" id="photoModalBackdrop"></div>
     <div class="photo-modal-dialog">
       <button type="button" class="video-modal-close" id="photoModalClose" aria-label="Close photo">&times;</button>
-      <button type="button" class="photo-modal-nav prev" id="photoModalPrev" aria-label="Previous photo">&#10094;</button>
+      <button type="button" class="photo-modal-nav prev" id="photoModalPrev"
+        aria-label="Previous photo">&#10094;</button>
       <img id="photoModalImg" src="" alt="Expanded WildVadi Gallery Photo" />
       <button type="button" class="photo-modal-nav next" id="photoModalNext" aria-label="Next photo">&#10095;</button>
       <div class="photo-modal-caption" id="photoModalCaption"></div>
     </div>
   </div>
 
-  <!-- Video Lightbox Modal -->
-  <div class="video-modal" id="videoModal" hidden aria-modal="true" role="dialog" aria-label="WildVadi Social Video">
-    <div class="video-modal-backdrop" id="videoModalBackdrop"></div>
-    <div class="video-modal-dialog">
-      <button type="button" class="video-modal-close" id="videoModalClose" aria-label="Close video">&times;</button>
-      <iframe id="videoFrame" src="" title="WildVadi YouTube Video" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
+  <script src="home.js"></script>
 </body>
+
 </html>
